@@ -4,7 +4,7 @@
 
 Providers work like the ones of the AI SDK. Yours lives in your own repository and you publish it as your own package. Nobody has to approve it before people can use it.
 
-1. Create a package that depends on `@trytrama/provider`. Add `@trytrama/provider-utils` if you want its helpers for settings, booking references and `fetch`.
+1. Create a package that depends on `@travel-sdk/provider`. Add `@travel-sdk/provider-utils` if you want its helpers for settings, booking references and `fetch`.
 2. Export a function that returns a `TravelProviderV1`:
 
    ```ts
@@ -12,8 +12,8 @@ Providers work like the ones of the AI SDK. Yours lives in your own repository a
      ProviderError,
      type SearchPart,
      type TravelProviderV1,
-   } from "@trytrama/provider";
-   import { loadSetting } from "@trytrama/provider-utils";
+   } from "@travel-sdk/provider";
+   import { loadSetting } from "@travel-sdk/provider-utils";
 
    export interface AcmeSettings {
      /** Your key. `ACME_API_KEY` by default. */
@@ -52,7 +52,7 @@ Providers work like the ones of the AI SDK. Yours lives in your own repository a
 5. Publish the package under your own name.
 6. Open a pull request here that adds a page about your provider to the documentation: what it sells, how to get an account, its settings and what it can't do.
 
-`@trytrama/connector-kit` is the runtime of the providers in this repository. It changes without notice, so don't build yours on it.
+`@travel-sdk/connector-kit` is the runtime of the providers in this repository. It changes without notice, so don't build yours on it.
 
 ## Change something here
 

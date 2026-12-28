@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@trytrama/travel-sdk": "workspace:^"
+    "travel-sdk": "workspace:^"
   }
 }

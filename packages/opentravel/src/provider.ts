@@ -13,8 +13,8 @@ import {
   type SearchRequest,
   type TravelProviderV1,
   TravelSDKError,
-} from "@trytrama/provider";
-import { type FetchFunction, loadSetting } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { type FetchFunction, loadSetting } from "@travel-sdk/provider-utils";
 
 import { OpenTravel } from "./client.ts";
 import type {

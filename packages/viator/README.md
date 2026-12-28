@@ -1,14 +1,14 @@
-# @trytrama/viator
+# @travel-sdk/viator
 
 Viator for the [Travel SDK](https://travel-sdk.dev): tours and activities, with your own partner account. The traveller buys on viator.com, at a link that credits the sale to you.
 
 ```bash
-npm install @trytrama/travel-sdk @trytrama/viator
+npm install travel-sdk @travel-sdk/viator
 ```
 
 ```ts
-import { createTravel } from "@trytrama/travel-sdk";
-import { viator } from "@trytrama/viator";
+import { viator } from "@travel-sdk/viator";
+import { createTravel } from "travel-sdk";
 
 const travel = createTravel({ providers: [viator()] }); // VIATOR_API_KEY
 

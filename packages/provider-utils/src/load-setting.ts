@@ -1,4 +1,4 @@
-import { LoadSettingError } from "@trytrama/provider";
+import { LoadSettingError } from "@travel-sdk/provider";
 
 export interface LoadSettingOptions {
   /** Read when the app passed nothing, such as `VIATOR_API_KEY`. */

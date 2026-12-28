@@ -1,5 +1,5 @@
 {
-  "name": "@trytrama/provider",
+  "name": "@travel-sdk/provider",
   "version": "0.1.0",
   "description": "The interface a provider of the Travel SDK implements.",
   "homepage": "https://travel-sdk.dev",

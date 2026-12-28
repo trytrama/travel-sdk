@@ -5,7 +5,7 @@
  */
 import type { Money } from "./travel.generated.ts";
 
-const MARKER = "trytrama.travel-sdk.error";
+const MARKER = "travel-sdk.error";
 
 function hasMarker(error: unknown, marker: string): boolean {
   const key = Symbol.for(marker);

@@ -3,7 +3,7 @@ import type {
   ProviderOffer,
   SearchRequest,
   Vertical,
-} from "@trytrama/provider";
+} from "@travel-sdk/provider";
 
 /**
  * Something a provider sells, at a price. It is plain JSON: store it and book

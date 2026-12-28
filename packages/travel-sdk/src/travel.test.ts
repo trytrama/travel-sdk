@@ -4,8 +4,8 @@ import {
   ProviderError,
   type SearchRequest,
   type TravelProviderV1,
-} from "@trytrama/provider";
-import { createBookingReference } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { createBookingReference } from "@travel-sdk/provider-utils";
 import { expect, test, vi } from "vitest";
 
 import { offerPrice } from "./offer.ts";

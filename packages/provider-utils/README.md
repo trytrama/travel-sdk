@@ -1,13 +1,13 @@
-# @trytrama/provider-utils
+# @travel-sdk/provider-utils
 
 What most providers of the [Travel SDK](https://travel-sdk.dev) need: reading a key, moving requests to another address and making booking references. Install it to write a provider.
 
 ```bash
-npm install @trytrama/provider @trytrama/provider-utils
+npm install @travel-sdk/provider @travel-sdk/provider-utils
 ```
 
 ```ts
-import { loadSetting } from "@trytrama/provider-utils";
+import { loadSetting } from "@travel-sdk/provider-utils";
 
 // The setting the app passed, or its environment variable. With neither, it
 // throws an error that names both.

@@ -1,4 +1,4 @@
-import type { GeoPoint, Place } from "@trytrama/connector-kit/contract/place";
+import type { GeoPoint, Place } from "@travel-sdk/connector-kit/contract/place";
 
 import { isRecord, parseJson, recordsOf, textOf } from "./viator-api.ts";
 

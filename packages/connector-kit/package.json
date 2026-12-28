@@ -1,5 +1,5 @@
 {
-  "name": "@trytrama/connector-kit",
+  "name": "@travel-sdk/connector-kit",
   "version": "0.1.0",
   "description": "The runtime behind the Travel SDK's own providers.",
   "homepage": "https://travel-sdk.dev",
@@ -47,8 +47,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@trytrama/provider": "workspace:^",
-    "@trytrama/provider-utils": "workspace:^",
+    "@travel-sdk/provider": "workspace:^",
+    "@travel-sdk/provider-utils": "workspace:^",
     "effect": "4.2.0",
     "zod": "^4.4.3"
   },

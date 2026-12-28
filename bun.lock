@@ -13,47 +13,47 @@
     "examples": {
       "name": "travel-sdk-examples",
       "dependencies": {
-        "@trytrama/travel-sdk": "workspace:^",
+        "travel-sdk": "workspace:^",
       },
     },
     "packages/connector-kit": {
-      "name": "@trytrama/connector-kit",
+      "name": "@travel-sdk/connector-kit",
       "version": "0.1.0",
       "dependencies": {
-        "@trytrama/provider": "workspace:^",
-        "@trytrama/provider-utils": "workspace:^",
+        "@travel-sdk/provider": "workspace:^",
+        "@travel-sdk/provider-utils": "workspace:^",
         "effect": "4.2.0",
         "zod": "^4.4.3",
       },
     },
     "packages/opentravel": {
-      "name": "@trytrama/opentravel",
+      "name": "@travel-sdk/opentravel",
       "version": "0.1.0",
       "dependencies": {
-        "@trytrama/provider": "workspace:^",
-        "@trytrama/provider-utils": "workspace:^",
+        "@travel-sdk/provider": "workspace:^",
+        "@travel-sdk/provider-utils": "workspace:^",
       },
     },
     "packages/provider": {
-      "name": "@trytrama/provider",
+      "name": "@travel-sdk/provider",
       "version": "0.1.0",
     },
     "packages/provider-utils": {
-      "name": "@trytrama/provider-utils",
+      "name": "@travel-sdk/provider-utils",
       "version": "0.1.0",
       "dependencies": {
-        "@trytrama/provider": "workspace:^",
+        "@travel-sdk/provider": "workspace:^",
       },
     },
     "packages/travel-sdk": {
-      "name": "@trytrama/travel-sdk",
+      "name": "travel-sdk",
       "version": "0.1.0",
       "dependencies": {
-        "@trytrama/provider": "workspace:^",
-        "@trytrama/provider-utils": "workspace:^",
+        "@travel-sdk/provider": "workspace:^",
+        "@travel-sdk/provider-utils": "workspace:^",
       },
       "devDependencies": {
-        "@trytrama/connector-kit": "workspace:^",
+        "@travel-sdk/connector-kit": "workspace:^",
         "ai": "^6.0.264",
       },
       "peerDependencies": {
@@ -64,12 +64,12 @@
       ],
     },
     "packages/viator": {
-      "name": "@trytrama/viator",
+      "name": "@travel-sdk/viator",
       "version": "0.1.0",
       "dependencies": {
-        "@trytrama/connector-kit": "workspace:^",
-        "@trytrama/provider": "workspace:^",
-        "@trytrama/provider-utils": "workspace:^",
+        "@travel-sdk/connector-kit": "workspace:^",
+        "@travel-sdk/provider": "workspace:^",
+        "@travel-sdk/provider-utils": "workspace:^",
         "effect": "4.2.0",
       },
     },
@@ -127,17 +127,15 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@trytrama/connector-kit": ["@trytrama/connector-kit@workspace:packages/connector-kit"],
+    "@travel-sdk/connector-kit": ["@travel-sdk/connector-kit@workspace:packages/connector-kit"],
 
-    "@trytrama/opentravel": ["@trytrama/opentravel@workspace:packages/opentravel"],
+    "@travel-sdk/opentravel": ["@travel-sdk/opentravel@workspace:packages/opentravel"],
 
-    "@trytrama/provider": ["@trytrama/provider@workspace:packages/provider"],
+    "@travel-sdk/provider": ["@travel-sdk/provider@workspace:packages/provider"],
 
-    "@trytrama/provider-utils": ["@trytrama/provider-utils@workspace:packages/provider-utils"],
+    "@travel-sdk/provider-utils": ["@travel-sdk/provider-utils@workspace:packages/provider-utils"],
 
-    "@trytrama/travel-sdk": ["@trytrama/travel-sdk@workspace:packages/travel-sdk"],
-
-    "@trytrama/viator": ["@trytrama/viator@workspace:packages/viator"],
+    "@travel-sdk/viator": ["@travel-sdk/viator@workspace:packages/viator"],
 
     "@types/chai": ["@types/chai@5.2.3", "", { "dependencies": { "@types/deep-eql": "*", "assertion-error": "^2.0.1" } }, "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA=="],
 
@@ -266,6 +264,8 @@
     "tinyexec": ["tinyexec@1.6.0", "", {}, "sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw=="],
 
     "tinyglobby": ["tinyglobby@0.2.17", "", { "dependencies": { "fdir": "^6.5.0", "picomatch": "^4.0.4" } }, "sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g=="],
+
+    "travel-sdk": ["travel-sdk@workspace:packages/travel-sdk"],
 
     "travel-sdk-examples": ["travel-sdk-examples@workspace:examples"],
 

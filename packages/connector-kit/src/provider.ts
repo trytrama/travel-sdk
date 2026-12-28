@@ -5,12 +5,12 @@ import {
   type SearchPart,
   type TravelProviderV1,
   UnsupportedOperationError,
-} from "@trytrama/provider";
+} from "@travel-sdk/provider";
 import {
   type FetchFunction,
   isBookingReference,
   withBaseURL,
-} from "@trytrama/provider-utils";
+} from "@travel-sdk/provider-utils";
 import { Effect, Exit, Stream } from "effect";
 import type { ZodType } from "zod";
 

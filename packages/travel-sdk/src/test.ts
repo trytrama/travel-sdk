@@ -8,7 +8,7 @@ import {
   type SearchRequest,
   type TravelProviderV1,
   type Vertical,
-} from "@trytrama/provider";
+} from "@travel-sdk/provider";
 
 export interface MockProviderOptions {
   /**

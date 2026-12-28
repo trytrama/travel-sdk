@@ -1,5 +1,5 @@
 {
-  "name": "@trytrama/viator",
+  "name": "@travel-sdk/viator",
   "version": "0.1.0",
   "description": "Viator for the Travel SDK: tours and activities.",
   "homepage": "https://travel-sdk.dev",
@@ -31,9 +31,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@trytrama/connector-kit": "workspace:^",
-    "@trytrama/provider": "workspace:^",
-    "@trytrama/provider-utils": "workspace:^",
+    "@travel-sdk/connector-kit": "workspace:^",
+    "@travel-sdk/provider": "workspace:^",
+    "@travel-sdk/provider-utils": "workspace:^",
     "effect": "4.2.0"
   },
   "engines": {

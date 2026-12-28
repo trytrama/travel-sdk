@@ -13,8 +13,8 @@ import {
   TravelSDKError,
   UnsupportedOperationError,
   type Vertical,
-} from "@trytrama/provider";
-import { createBookingReference } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { createBookingReference } from "@travel-sdk/provider-utils";
 
 import { type Offer, offerPrice, type OffersFor } from "./offer.ts";
 import {

@@ -1,20 +1,20 @@
 import type {
   Activity,
   ActivityRating,
-} from "@trytrama/connector-kit/contract/activity";
-import { ACTIVITY_PHOTO_LIMIT } from "@trytrama/connector-kit/contract/activity";
-import { currencyCodeSchema } from "@trytrama/connector-kit/contract/codes";
+} from "@travel-sdk/connector-kit/contract/activity";
+import { ACTIVITY_PHOTO_LIMIT } from "@travel-sdk/connector-kit/contract/activity";
+import { currencyCodeSchema } from "@travel-sdk/connector-kit/contract/codes";
 import {
   decimalStringSchema,
   multiplyByDecimal,
-} from "@trytrama/connector-kit/contract/decimal";
-import { currencyMinorUnits } from "@trytrama/connector-kit/contract/fx";
-import type { Money } from "@trytrama/connector-kit/contract/money";
+} from "@travel-sdk/connector-kit/contract/decimal";
+import { currencyMinorUnits } from "@travel-sdk/connector-kit/contract/fx";
+import type { Money } from "@travel-sdk/connector-kit/contract/money";
 import {
   type OfferRedirect,
   offerRedirectSchema,
-} from "@trytrama/connector-kit/contract/offer";
-import type { Policy } from "@trytrama/connector-kit/contract/policy";
+} from "@travel-sdk/connector-kit/contract/offer";
+import type { Policy } from "@travel-sdk/connector-kit/contract/policy";
 
 const SELLER = "Viator";
 

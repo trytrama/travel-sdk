@@ -4,7 +4,7 @@ import {
   type SearchRequest,
   TravelSDKError,
   type Vertical,
-} from "@trytrama/provider";
+} from "@travel-sdk/provider";
 
 const DAY_MS = 86_400_000;
 const INFANT_UNTIL = 2;
