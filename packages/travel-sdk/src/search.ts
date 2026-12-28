@@ -57,7 +57,7 @@ function sorted<O extends Offer>(offers: readonly O[]): O[] {
   const currencies = [
     ...new Set(offers.map((offer) => offerPrice(offer).currency)),
   ];
-  return offers.toSorted((a, b) => {
+  return [...offers].sort((a, b) => {
     const left = offerPrice(a);
     const right = offerPrice(b);
     return left.currency === right.currency

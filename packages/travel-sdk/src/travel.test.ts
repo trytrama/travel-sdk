@@ -272,6 +272,24 @@ test("a failure the provider did not foresee leaves the booking unknown", async 
   ).rejects.toMatchObject({ name: "OutcomeUnknownError", reference });
 });
 
+test("a failure the provider did not foresee leaves the cancellation unknown", async () => {
+  const { offer, travel } = await anOffer({
+    ...createMockProvider(),
+    doCancel: () => Promise.reject(new TypeError("fetch failed")),
+  });
+  const booking = await travel.book({
+    maxTotal: offerPrice(offer),
+    offer,
+    parties: PARTIES,
+  });
+
+  await expect(travel.cancel(booking)).rejects.toMatchObject({
+    name: "OutcomeUnknownError",
+    operation: "cancel",
+    reference: booking.reference,
+  });
+});
+
 test("what a provider can't do is an error that says so", async () => {
   const { provider, specificationVersion, verticals, doSearch } =
     createMockProvider();
