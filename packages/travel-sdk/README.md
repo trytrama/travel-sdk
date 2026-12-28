@@ -27,9 +27,9 @@ for (const offer of offers) {
 - Every provider is asked at once, and one that fails doesn't fail the search: `providers` says what each one answered.
 - `book` takes a `maxTotal`, so nothing is booked over the price you agreed to.
 - When a supplier doesn't say whether it booked, you get an `OutcomeUnknownError` and a reference to check it with.
-- `travel-sdk/agent` has tools for an AI agent, and `travel-sdk/ai` the same ones for the AI SDK (`ai` version 6).
+- `travel-sdk/agent` has tools for an AI agent, and `travel-sdk/ai` the same ones for the AI SDK (`ai` versions 6 and 7).
 - `travel-sdk/test` has a provider for your tests, with no network.
 
 Documentation and providers: https://travel-sdk.dev/docs
 
-Apache-2.0
+Made by [Trama](https://trama.so). Apache-2.0

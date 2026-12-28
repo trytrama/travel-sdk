@@ -1,6 +1,6 @@
 {
   "name": "travel-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One interface to search and book travel with any provider, from your app or your AI agent.",
   "homepage": "https://travel-sdk.dev",
   "bugs": "https://github.com/trytrama/travel-sdk/issues",
@@ -51,7 +51,7 @@
     "ai": "^6.0.264"
   },
   "peerDependencies": {
-    "ai": "^6.0.0"
+    "ai": "^6.0.0 || ^7.0.0"
   },
   "peerDependenciesMeta": {
     "ai": {

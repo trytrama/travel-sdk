@@ -2,7 +2,7 @@
 
 One TypeScript interface to search and book travel with any supplier, from your app or your AI agent. Each supplier is a package you install, and you use your own account with it.
 
-It is free and open source, under the Apache License 2.0.
+It is made by [Trama](https://trama.so), and it is free and open source under the Apache License 2.0.
 
 Documentation: https://travel-sdk.dev/docs
 
