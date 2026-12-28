@@ -135,6 +135,16 @@ function supported<K extends keyof TravelProviderV1>(
   return found;
 }
 
+/** A failure the provider did not foresee may have come after it acted. */
+function writeError(
+  error: unknown,
+  write: { operation: "book" | "cancel"; provider: string; reference: string }
+): TravelSDKError {
+  return TravelSDKError.isInstance(error)
+    ? error
+    : new OutcomeUnknownError({ ...write, cause: error });
+}
+
 function samePrice(a: Money, b: Money): boolean {
   return a.amount === b.amount && a.currency === b.currency;
 }
@@ -260,12 +270,7 @@ export function createTravel({ providers }: TravelOptions): Travel {
       const booking = await doBook({ offer, parties, reference });
       return { ...booking, provider: provider.provider, reference };
     } catch (error) {
-      if (TravelSDKError.isInstance(error)) {
-        throw error;
-      }
-      // A failure the provider did not foresee may have come after it booked.
-      throw new OutcomeUnknownError({
-        cause: error,
+      throw writeError(error, {
         operation: "book",
         provider: provider.provider,
         reference,
@@ -288,7 +293,15 @@ export function createTravel({ providers }: TravelOptions): Travel {
           message: "The booking has no locator: there is nothing to cancel.",
         });
       }
-      return await doCancel({ providerState, reference, supplierReference });
+      try {
+        return await doCancel({ providerState, reference, supplierReference });
+      } catch (error) {
+        throw writeError(error, {
+          operation: "cancel",
+          provider,
+          reference,
+        });
+      }
     },
     checkCredentials: (options = {}) =>
       Promise.all(
