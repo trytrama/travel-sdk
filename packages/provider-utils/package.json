@@ -1,5 +1,5 @@
 {
-  "name": "@trytrama/provider-utils",
+  "name": "@travel-sdk/provider-utils",
   "version": "0.1.0",
   "description": "What providers of the Travel SDK share: settings, references and fetch.",
   "homepage": "https://travel-sdk.dev",
@@ -31,7 +31,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@trytrama/provider": "workspace:^"
+    "@travel-sdk/provider": "workspace:^"
   },
   "engines": {
     "node": ">=20.3"

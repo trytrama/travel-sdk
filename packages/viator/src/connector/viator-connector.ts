@@ -7,11 +7,11 @@ import {
   type OfferDraft,
   SupplierRejected,
   SupplierUnavailable,
-} from "@trytrama/connector-kit/connector";
-import type { ConnectorContext } from "@trytrama/connector-kit/context";
-import type { ConnectorId } from "@trytrama/connector-kit/contract/connector";
-import type { Place } from "@trytrama/connector-kit/contract/place";
-import type { SearchRequest } from "@trytrama/connector-kit/contract/search";
+} from "@travel-sdk/connector-kit/connector";
+import type { ConnectorContext } from "@travel-sdk/connector-kit/context";
+import type { ConnectorId } from "@travel-sdk/connector-kit/contract/connector";
+import type { Place } from "@travel-sdk/connector-kit/contract/place";
+import type { SearchRequest } from "@travel-sdk/connector-kit/contract/search";
 import { Clock, Effect, Stream } from "effect";
 
 import {

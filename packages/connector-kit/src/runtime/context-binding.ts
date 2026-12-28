@@ -265,7 +265,7 @@ export function boundLogOf(options: object): ConnectorLog | undefined {
 
 export const RunningOperationRef = Context.Reference<
   RunningOperation | undefined
->("@trytrama/connector-kit/RunningOperation", {
+>("@travel-sdk/connector-kit/RunningOperation", {
   defaultValue: () => undefined,
 });
 

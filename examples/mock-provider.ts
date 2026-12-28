@@ -2,8 +2,8 @@
  * Searches and books with a provider that has no supplier behind it. It needs
  * no account and no network: `bun examples/mock-provider.ts`.
  */
-import { createBookingReference, createTravel } from "@trytrama/travel-sdk";
-import { createMockProvider } from "@trytrama/travel-sdk/test";
+import { createBookingReference, createTravel } from "travel-sdk";
+import { createMockProvider } from "travel-sdk/test";
 
 const travel = createTravel({ providers: [createMockProvider()] });
 

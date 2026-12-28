@@ -1,9 +1,9 @@
 import {
   createConnectorProvider,
   type ProviderSettings,
-} from "@trytrama/connector-kit";
-import type { TravelProviderV1 } from "@trytrama/provider";
-import { loadSetting } from "@trytrama/provider-utils";
+} from "@travel-sdk/connector-kit";
+import type { TravelProviderV1 } from "@travel-sdk/provider";
+import { loadSetting } from "@travel-sdk/provider-utils";
 
 import { createViatorConnector } from "./connector/viator-connector.ts";
 

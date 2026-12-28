@@ -4,7 +4,7 @@ import {
   type ProviderErrorOptions,
   TravelSDKError,
   UnsupportedOperationError,
-} from "@trytrama/provider";
+} from "@travel-sdk/provider";
 import { Cause } from "effect";
 
 import type { ConnectorError } from "./runtime/connector.ts";

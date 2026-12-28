@@ -24,11 +24,9 @@ test("isInstance tells each error from the others", () => {
 test("isInstance works on an error of another copy of the package", () => {
   const foreign = new Error("acme: rejected.");
   for (const marker of ["", ".ProviderError"]) {
-    Object.defineProperty(
-      foreign,
-      Symbol.for(`trytrama.travel-sdk.error${marker}`),
-      { value: true }
-    );
+    Object.defineProperty(foreign, Symbol.for(`travel-sdk.error${marker}`), {
+      value: true,
+    });
   }
 
   expect(foreign).not.toBeInstanceOf(ProviderError);

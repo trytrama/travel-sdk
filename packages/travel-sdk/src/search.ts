@@ -6,8 +6,8 @@ import {
   type StayDestinationNotice,
   type TravelProviderV1,
   TravelSDKError,
-} from "@trytrama/provider";
-import { createOfferId } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { createOfferId } from "@travel-sdk/provider-utils";
 
 import { type Offer, offerPrice, type OffersFor } from "./offer.ts";
 

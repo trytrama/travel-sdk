@@ -1,5 +1,5 @@
 {
-  "name": "@trytrama/opentravel",
+  "name": "@travel-sdk/opentravel",
   "version": "0.1.0",
   "description": "OpenTravel for the Travel SDK: every supplier Trama has an agreement with, on one key.",
   "homepage": "https://travel-sdk.dev",
@@ -31,8 +31,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@trytrama/provider": "workspace:^",
-    "@trytrama/provider-utils": "workspace:^"
+    "@travel-sdk/provider": "workspace:^",
+    "@travel-sdk/provider-utils": "workspace:^"
   },
   "engines": {
     "node": ">=20.3"

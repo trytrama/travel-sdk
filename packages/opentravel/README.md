@@ -1,16 +1,16 @@
-# @trytrama/opentravel
+# @travel-sdk/opentravel
 
 [OpenTravel](https://opentravel.sh) for the [Travel SDK](https://travel-sdk.dev): several travel suppliers behind one key.
 
 OpenTravel is in private beta. How to ask for a key is in the [documentation](https://travel-sdk.dev/docs/providers/opentravel).
 
 ```bash
-npm install @trytrama/travel-sdk @trytrama/opentravel
+npm install travel-sdk @travel-sdk/opentravel
 ```
 
 ```ts
-import { opentravel } from "@trytrama/opentravel";
-import { createTravel } from "@trytrama/travel-sdk";
+import { opentravel } from "@travel-sdk/opentravel";
+import { createTravel } from "travel-sdk";
 
 const travel = createTravel({ providers: [opentravel()] }); // OPENTRAVEL_API_KEY
 

@@ -21,8 +21,8 @@ import {
   PriceChangedError,
   TravelSDKError,
   UnsupportedOperationError,
-} from "@trytrama/provider";
-import { createBookingReference } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { createBookingReference } from "@travel-sdk/provider-utils";
 
 import { isRecord, ToolInputError, toSearchRequest } from "./agent-search.ts";
 import { describeOffer, formatMoney, type Offer, offerPrice } from "./offer.ts";

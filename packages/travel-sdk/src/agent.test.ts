@@ -1,5 +1,5 @@
-import { searchRequestSchema } from "@trytrama/connector-kit/contract/search";
-import type { Party } from "@trytrama/provider";
+import { searchRequestSchema } from "@travel-sdk/connector-kit/contract/search";
+import type { Party } from "@travel-sdk/provider";
 import { expect, test, vi } from "vitest";
 
 import { toSearchRequest } from "./agent-search.ts";

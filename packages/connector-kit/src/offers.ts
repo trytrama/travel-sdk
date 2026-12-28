@@ -4,8 +4,8 @@ import {
   type Price,
   ProviderError,
   type ProviderOffer,
-} from "@trytrama/provider";
-import { createOfferId } from "@trytrama/provider-utils";
+} from "@travel-sdk/provider";
+import { createOfferId } from "@travel-sdk/provider-utils";
 
 import type { Activity } from "./contract/activity.ts";
 import { type Party, pricingPartyOf } from "./contract/party.ts";

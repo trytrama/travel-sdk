@@ -1,5 +1,5 @@
-export * from "@trytrama/provider";
-export { createBookingReference } from "@trytrama/provider-utils";
+export * from "@travel-sdk/provider";
+export { createBookingReference } from "@travel-sdk/provider-utils";
 export {
   type ActivityOffer,
   type CarOffer,

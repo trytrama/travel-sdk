@@ -1,13 +1,13 @@
-# @trytrama/provider
+# @travel-sdk/provider
 
-The interface that a provider of the [Travel SDK](https://travel-sdk.dev) implements, and the errors it throws. Install it to write a provider. An app only needs `@trytrama/travel-sdk`, which exports the same types.
+The interface that a provider of the [Travel SDK](https://travel-sdk.dev) implements, and the errors it throws. Install it to write a provider. An app only needs `travel-sdk`, which exports the same types.
 
 ```bash
-npm install @trytrama/provider @trytrama/provider-utils
+npm install @travel-sdk/provider @travel-sdk/provider-utils
 ```
 
 ```ts
-import type { TravelProviderV1 } from "@trytrama/provider";
+import type { TravelProviderV1 } from "@travel-sdk/provider";
 
 export function myProvider(): TravelProviderV1 {
   return {

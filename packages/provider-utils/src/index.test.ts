@@ -1,4 +1,4 @@
-import { LoadSettingError } from "@trytrama/provider";
+import { LoadSettingError } from "@travel-sdk/provider";
 import { afterEach, expect, test, vi } from "vitest";
 
 import {
