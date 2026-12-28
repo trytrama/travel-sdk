@@ -1,0 +1,5 @@
+export const RATE_WINDOW_MS = 1000;
+
+export const MAX_SUPPLIER_PAUSE_MS = 60_000;
+
+export const DEFAULT_SUPPLIER_PAUSE_MS = RATE_WINDOW_MS;

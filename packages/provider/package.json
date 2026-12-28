@@ -1,0 +1,36 @@
+{
+  "name": "@trytrama/provider",
+  "version": "0.1.0",
+  "description": "The interface a provider of the Travel SDK implements.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/provider"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

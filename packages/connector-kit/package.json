@@ -1,0 +1,58 @@
+{
+  "name": "@trytrama/connector-kit",
+  "version": "0.1.0",
+  "description": "The runtime behind the Travel SDK's own providers.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/connector-kit"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./connector": {
+      "types": "./dist/runtime/connector.d.ts",
+      "default": "./dist/runtime/connector.js"
+    },
+    "./context": {
+      "types": "./dist/runtime/context.d.ts",
+      "default": "./dist/runtime/context.js"
+    },
+    "./http-client": {
+      "types": "./dist/runtime/http-client.d.ts",
+      "default": "./dist/runtime/http-client.js"
+    },
+    "./contract/*": {
+      "types": "./dist/contract/*.d.ts",
+      "default": "./dist/contract/*.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trytrama/provider": "workspace:^",
+    "@trytrama/provider-utils": "workspace:^",
+    "effect": "4.2.0",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

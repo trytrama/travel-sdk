@@ -1,0 +1,8 @@
+{
+  "name": "travel-sdk-examples",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@trytrama/travel-sdk": "workspace:^"
+  }
+}

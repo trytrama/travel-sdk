@@ -1,0 +1,39 @@
+{
+  "name": "@trytrama/provider-utils",
+  "version": "0.1.0",
+  "description": "What providers of the Travel SDK share: settings, references and fetch.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/provider-utils"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trytrama/provider": "workspace:^"
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

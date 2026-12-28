@@ -1,0 +1,64 @@
+{
+  "name": "@trytrama/travel-sdk",
+  "version": "0.1.0",
+  "description": "One interface to search and book travel with any provider, from your app or your AI agent.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/travel-sdk"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./agent": {
+      "types": "./dist/agent.d.ts",
+      "default": "./dist/agent.js"
+    },
+    "./ai": {
+      "types": "./dist/ai.d.ts",
+      "default": "./dist/ai.js"
+    },
+    "./test": {
+      "types": "./dist/test.d.ts",
+      "default": "./dist/test.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trytrama/provider": "workspace:^",
+    "@trytrama/provider-utils": "workspace:^"
+  },
+  "devDependencies": {
+    "@trytrama/connector-kit": "workspace:^",
+    "ai": "^6.0.264"
+  },
+  "peerDependencies": {
+    "ai": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "ai": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "@trytrama/opentravel",
+  "version": "0.1.0",
+  "description": "OpenTravel for the Travel SDK: every supplier Trama has an agreement with, on one key.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/opentravel"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trytrama/provider": "workspace:^",
+    "@trytrama/provider-utils": "workspace:^"
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

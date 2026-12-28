@@ -1,0 +1,42 @@
+{
+  "name": "@trytrama/viator",
+  "version": "0.1.0",
+  "description": "Viator for the Travel SDK: tours and activities.",
+  "homepage": "https://travel-sdk.dev",
+  "bugs": "https://github.com/trytrama/travel-sdk/issues",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trytrama/travel-sdk.git",
+    "directory": "packages/viator"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@trytrama/connector-kit": "workspace:^",
+    "@trytrama/provider": "workspace:^",
+    "@trytrama/provider-utils": "workspace:^",
+    "effect": "4.2.0"
+  },
+  "engines": {
+    "node": ">=20.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "travel-sdk-repository",
+  "private": true,
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/*",
+    "examples"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "bun run --filter './packages/*' build",
+    "test": "vitest run",
+    "typecheck": "bun run --filter './packages/*' typecheck && tsc --noEmit -p examples"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "bun@1.3.11"
+}
