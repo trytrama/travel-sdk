@@ -47,7 +47,7 @@
     },
     "packages/travel-sdk": {
       "name": "travel-sdk",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "dependencies": {
         "@travel-sdk/provider": "workspace:^",
         "@travel-sdk/provider-utils": "workspace:^",
@@ -57,7 +57,7 @@
         "ai": "^6.0.264",
       },
       "peerDependencies": {
-        "ai": "^6.0.0",
+        "ai": "^6.0.0 || ^7.0.0",
       },
       "optionalPeers": [
         "ai",
